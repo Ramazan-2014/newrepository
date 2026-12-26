@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>С Новым годом и Рождеством!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+
+  <main class="card">
+    <div class="card-top">
+      <div class="lights" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <button id="themeBtn" class="theme-btn" type="button" title="Сменить тему оформления">🎨 Тема</button>
+    </div>
+
+    <button id="treeBtn" class="tree" type="button" title="Нажми на ёлку!">🎄</button>
+    <p class="subtitle">Светлых и волшебных праздников</p>
+    <h1>С Новым годом<br>и Рождеством!</h1>
+
+    <!-- Обратный отсчёт до Нового года -->
+    <section class="timer-box" aria-label="Обратный отсчёт до Нового года">
+      <p class="timer-label" id="timerLabel">До Нового 2027 года осталось:</p>
+      <div class="countdown">
+        <div class="time-unit">
+          <span class="num" id="cd-d">00</span>
+          <span class="unit-name" id="cd-d-label">дней</span>
+        </div>
+        <div class="time-unit">
+          <span class="num" id="cd-h">00</span>
+          <span class="unit-name" id="cd-h-label">часов</span>
+        </div>
+        <div class="time-unit">
+          <span class="num" id="cd-m">00</span>
+          <span class="unit-name" id="cd-m-label">минут</span>
+        </div>
+        <div class="time-unit">
+          <span class="num" id="cd-s">00</span>
+          <span class="unit-name" id="cd-s-label">секунд</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="message" id="message">
+      <p>
+        От всей души поздравляю с наступающим Новым годом и Светлым Рождеством!
+        Пусть в вашем доме всегда живут тепло, уют, гармония и искренний смех,
+        а каждый день нового года приносит добрые вести и светлые надежды.
+      </p>
+      <p>
+        Пусть рождественская звезда освещает ваш путь, оберегает от любых тревог
+        и помогает сбываться самым заветным мечтам. Крепкого здоровья, душевного
+        покоя и бесконечного счастья вам и вашим близким!
+      </p>
+    </div>
+
+    <div class="actions">
+      <button id="nextWishBtn" class="btn primary" type="button">🎁 Другое пожелание</button>
+      <button id="saluteBtn" class="btn secondary" type="button">🎆 Салют</button>
+      <button id="copyBtn" class="btn secondary" type="button">📋 Скопировать</button>
+    </div>
+
+    <footer class="footer">
+      <span class="signature">С теплом и наилучшими пожеланиями ✨</span>
+      <span class="year">2027</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
